@@ -81,8 +81,11 @@ The profile page for an author
 ## Friends
 An Author's list of friends
 ![Friends page mockup](https://raw.githubusercontent.com/jsurya/cmput410-project-documents/master/friends.jpg)
+The profile page for an unrelated author
 ![Public profile mockup](https://raw.githubusercontent.com/jsurya/cmput410-project-documents/master/public-profile.jpg)
+The profile page for a followed author
 ![Following profile mockup](https://raw.githubusercontent.com/jsurya/cmput410-project-documents/master/following-profile.jpg)
+The profile page for a friended author
 ![Friend profile mockup](https://raw.githubusercontent.com/jsurya/cmput410-project-documents/master/friend-profile.jpg)
 ### Relevant User Stories
 #### Friend Management
