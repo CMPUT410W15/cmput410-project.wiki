@@ -63,7 +63,7 @@ Interface for creating posts
 * The privacy of the post can be modified by clicking the "globe" icon
 
 ## Profile Page
-The profile page for an author
+The profile page for the authenticated author
 ![Profile page mockup](https://raw.githubusercontent.com/jsurya/cmput410-project-documents/master/my-profile.jpg)
 ### Relevant User Stories
 #### Post and Profile Management
