@@ -61,8 +61,11 @@ Interface for creating posts
 - As an author, posts I create can be public [#14](https://github.com/CMPUT410W15/cmput410-project/issues/14)
 
 * The privacy of the post can be modified by clicking the "globe" icon
+* Icons representing the level of privacy are shown below:
+![Privacy settings](https://raw.githubusercontent.com/jsurya/cmput410-project-documents/3d806760dfb0dcbc8cc37801af7a4e26ade054a6/privacy%20settings.jpg)
 
 ## Profile Page
+
 The profile page for the authenticated author
 ![Profile page mockup](https://raw.githubusercontent.com/jsurya/cmput410-project-documents/master/my-profile.jpg)
 ### Relevant User Stories
@@ -79,7 +82,7 @@ The profile page for the authenticated author
 * Posts can be deleted on by clicking the "trash can" icon under the corresponding post
 
 ## Friends
-An Author's list of friends
+An author's list of friends
 ![Friends page mockup](https://raw.githubusercontent.com/jsurya/cmput410-project-documents/master/friends.jpg)
 The profile page for an unrelated author
 ![Public profile mockup](https://raw.githubusercontent.com/jsurya/cmput410-project-documents/master/public-profile.jpg)
