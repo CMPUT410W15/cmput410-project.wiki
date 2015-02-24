@@ -1,0 +1,7 @@
+References
+==========
+
+Links
+-----
+
+1. https://charlesleifer.com/blog/self-referencing-many-many-through/
