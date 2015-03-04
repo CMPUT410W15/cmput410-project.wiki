@@ -5,6 +5,7 @@ Links
 -----
 
 1. https://charlesleifer.com/blog/self-referencing-many-many-through/
+2. https://mayukhsaha.wordpress.com/2013/05/09/simple-login-and-user-registration-application-using-django/
 
 
 Resources
