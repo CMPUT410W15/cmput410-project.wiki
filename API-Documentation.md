@@ -290,3 +290,29 @@ An object specifying the authors which are following the specified author.
       ]
     }
     
+### Send a friend request to a specific author.
+
+Sends a friend request.
+
+##### Request:
+
+    POST /friendrequest
+    
+    {                                                                                                                                                 
+       "query": "friendrequest",                                                                                                                       
+       "author": {                                                                                                                                     
+         "displayname": "John"                                                                                                                       
+         "id": <REMOTE_AUTHOR_ID>,                                                                                                   
+         "host": <REMOTE_HOST_URL1>,                                                                                                 
+       },                                                                                                                                              
+       "friend": {                                                                                                                                     
+         "displayname":"Jake",                                                                                                                       
+         "id": <AUTHOR_ID>,                                                                                                   
+         "host":"http://cs410.cs.ualberta.ca:41081",                                                                                                 
+         "url":"http://cs410.cs.ualberta.ca:41081/author/<AUTHOR_ID>"                                                           
+       }                                                                                                                                               
+    }
+         
+##### Response:
+
+Response with a status code. This can be 200, 400 or 404.
