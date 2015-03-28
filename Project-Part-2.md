@@ -103,7 +103,7 @@ Returns all posts visible to the currently authenticated user.
 
 ##### Request:
 
-    GET /posts
+    GET /author/posts
     
 ##### Response:
 
@@ -120,7 +120,7 @@ Returns all posts marked as public on the server
 
 ##### Request:
 
-    GET /posts/public
+    GET /posts
     
 ##### Response:
 
