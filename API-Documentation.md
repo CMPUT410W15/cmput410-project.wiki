@@ -27,9 +27,9 @@ All URIs in this document are located at the endpoint: `http://cs410.cs.ualberta
 All requests must make use of HTTP Basic Auth of the following structure:
 
 ```
-Authorization: username:host:password
+Authorization: uuid:host:password
 ```
-Where `username` represents the user making the request, `host` represents a known host which has been added by the *SocialDistribution* team and `password` is negotiated privately.
+Where `uuid` represents the uuid of the user making the request, `host` represents a known host which has been added by the *SocialDistribution* team and `password` is negotiated privately.
 
 ### Objects
 
