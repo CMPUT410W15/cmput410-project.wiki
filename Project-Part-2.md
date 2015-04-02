@@ -28,6 +28,12 @@ All URIs in this document are located at the endpoint: `http://cs410.cs.ualberta
 
 All requests must make use of HTTP Basic Auth using a username and password negotiated at time of server setup.
 
+```
+Authorization: uuid:host:password
+```
+Where `uuid` represents the uuid of the user making the request, `host` represents a known host which has been added by the *SocialDistribution* team and `password` is negotiated privately.
+
+
 ### Objects
 
 The objects returned by the methods of the API are specified below in commented JSON format.
