@@ -24,7 +24,7 @@
 
 ### Endpoint
 
-All URIs in this document are located at the endpoint: `http://cs410.cs.ualberta.ca:41081/api/`. 
+All URIs in this document are located at the endpoint: `http://cs410.cs.ualberta.ca:41084/api/`. 
 
 All requests must make use of HTTP Basic Auth using a username and password negotiated at time of server setup.
 
