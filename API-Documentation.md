@@ -13,10 +13,10 @@
 ### Friends
 
 - Get all authors on host.
-- Get information and connections about one author on host.
-- Query whether one author is following another.
-- Query whether which members of a list of authors are following a specified author.
-- Get the authors on the host following a specific author on a specific host.
+- Get information and friends about one author on host.
+- Query whether one author is friends with another.
+- Query whether which members of a list of authors are friends with a specified author.
+- Get the authors on the host who are friends with a specific author on a specific host.
  
 ## API Requirements
 
@@ -191,7 +191,7 @@ An array of author objects in alphabetical order of display name.
 
 ### Get information and connections about one author on host
 
-Returns author information and connections for given author.
+Returns author information and friends for given author.
 
 ##### Request:
 
@@ -199,7 +199,7 @@ Returns author information and connections for given author.
 
 ##### Response:
 
-An object, containing an array of all connections in alphabetical order by host then username.
+An object, containing an array of all friends in alphabetical order by host then username.
 
     {
       "id": <AUTHOR_ID>,
@@ -212,9 +212,9 @@ An object, containing an array of all connections in alphabetical order by host 
       ]
     }
 
-### Query whether one author is following another.
+### Query whether one author is friends with another.
 
-Returns a YES or NO response whether the passed first author is following the second.
+Returns a YES or NO response whether the passed first author is friends with the second.
 
 ##### Request:
 
@@ -234,9 +234,9 @@ An object, specifying the query and response.
       "friends": "YES" 
     }
 
-### Query which members of a list of authors are following a specified author.
+### Query which members of a list of authors are friends with a specified author.
 
-Returns a subset of the passed list of authors that are being followed by the specified author.
+Returns a subset of the passed list of authors that are friends with the specified author.
 
 ##### Request:
 
@@ -254,7 +254,7 @@ Returns a subset of the passed list of authors that are being followed by the sp
     
 ##### Response:
 
-An object specifying the members of the passed list which are following the specified author.
+An object specifying the members of the passed list which are friends with the specified author.
    
     {
       "query": "friends",
@@ -266,17 +266,17 @@ An object specifying the members of the passed list which are following the spec
       ]
     }
 
-### Query which authors are following a specified author.
+### Query which authors are friends with a specified author.
 
-Returns all authors on host who are following a specific author.
+Returns all authors on host who are friends with specific author.
 
 ##### Request:
 
-    GET /friends/following/<AUTHOR_ID>
+    GET /friends/friends/<AUTHOR_ID>
     
 ##### Response:
 
-An object specifying the authors which are following the specified author.
+An object specifying the authors who are friends with the specified author.
 
     {
       "query": "friends",
