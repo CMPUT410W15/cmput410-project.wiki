@@ -272,7 +272,7 @@ Returns all authors on host who are friends with specific author.
 
 ##### Request:
 
-    GET /friends/friends/<AUTHOR_ID>
+    GET /friends/<AUTHOR_ID>/friends
     
 ##### Response:
 
