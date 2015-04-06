@@ -13,4 +13,4 @@ Resources
 =========
 The icons in this project are from the [IcoMoon.io](https://icomoon.io/) pack which is licensed under GPL / CC BY 4.0
 
-Sample image for testing Images app as well as various other images seen in screenshots are by [Ilya Kuvshinov](http://kr0npr1nz.deviantart.com/)
+Sample image for testing Images app as well as various other images seen in screenshots are by [KR0NPR1NZ (Ilya Kuvshinov)](http://kr0npr1nz.deviantart.com/)
