@@ -39,7 +39,7 @@
 
 ## Feedback
 
- - update this
+ - Added colours to [friends page](https://github.com/CMPUT410W15/cmput410-project/blob/master/author/templates/friends.html) for different nodes.
 
 ## video demo
 
