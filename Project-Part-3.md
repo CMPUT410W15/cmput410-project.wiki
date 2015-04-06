@@ -40,6 +40,7 @@
 ## Feedback
 
  - Added colours to [friends page](https://github.com/CMPUT410W15/cmput410-project/blob/master/author/templates/friends.html) for different nodes.
+ -  Added colours to [stream pages](https://github.com/CMPUT410W15/cmput410-project/tree/master/templates) for different nodes.
 
 ## video demo
 
