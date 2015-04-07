@@ -1,1 +1,3 @@
-AJAX documentation to go here.
+The AJAX used in this project was done with much inspiration from this tutorial (https://realpython.com/blog/python/django-and-ajax-form-submissions/) and it's corresponding github repository (https://github.com/realpython/django-form-fun). 
+
+AJAX was used specifically in the stream pages (home.html and authorhome.html) for the addition of comments to posts and the deletion of author's posts. AJAX was used in these two circumstances to update the relevant portions of the webpage a viewer is using without requiring a page reload or refresh in order to do so. 
