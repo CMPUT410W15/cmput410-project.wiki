@@ -42,7 +42,7 @@
  - Added colours to [friends page](https://github.com/CMPUT410W15/cmput410-project/blob/master/author/templates/friends.html) for different nodes.
  -  Added colours to [stream pages](https://github.com/CMPUT410W15/cmput410-project/tree/master/templates) for different nodes.
 
-## video demo
+## Video demo
 
- - #1 https://www.youtube.com/watch?v=LMXgsJjSdEg
+ - #1 Super Hype video https://www.youtube.com/watch?v=LMXgsJjSdEg
  - #2 https://www.youtube.com/watch?v=txVXY67Uc9g
