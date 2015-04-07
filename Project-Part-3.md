@@ -44,4 +44,5 @@
 
 ## video demo
 
- - update this
+ - #1 https://www.youtube.com/watch?v=LMXgsJjSdEg
+ - #2 https://www.youtube.com/watch?v=txVXY67Uc9g
