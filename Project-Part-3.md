@@ -35,7 +35,7 @@
 
 ## AJAX Usage
 
- - Update this
+ - [AJAX docs](https://github.com/CMPUT410W15/cmput410-project/wiki/AJAX-Documentation)
 
 ## Feedback
 
